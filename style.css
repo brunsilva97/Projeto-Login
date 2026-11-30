@@ -1,0 +1,128 @@
+@charset "UTF8";
+
+:root {
+    --cor1: #002B67;
+    --cor2: #0a1b3328;
+    --cor3: #5285CC;
+    --cor4: #99C4FF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-image: url(img/Monochromatic.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.container {
+    display: inline-block;
+    height: 500px;
+    width: 350px;
+    border: 5px solid rgba(0, 0, 0, 0.295);
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+}
+
+.info .campo {
+    padding: 20px 0px 0px 0px;
+    margin: 30px 30px;
+    color: white;
+    border-bottom: 1px solid white;
+}
+
+.container .foto {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.container .foto img{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(55, 37, 61, 0.194);
+    border-radius: 50%;
+    filter: brightness(0) invert(1);
+}
+
+.info .campo {
+    display: flex;
+}
+
+.info .campo input {
+    border: none;
+    width: 280px;
+    height: 30px;
+    text-align: left;
+    background: transparent;
+    margin: 0 0 0 20px;
+}
+
+.info .campo input:focus {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+.info .campo input::placeholder {
+    color: white;
+    font-weight: 300;
+    font-size: 15px;
+    
+}
+
+.container .button {
+    text-align: center;
+    margin-bottom: 40px;
+    color: rgb(235, 232, 232);
+   
+}
+
+.container .button label {
+    margin: 0 20px 0 0;
+    cursor: pointer;
+}
+
+.container .button label:hover{
+    color: rgba(0, 0, 255, 0.315);
+}
+
+.container .button a {
+    text-decoration: none;
+    color: rgb(235, 232, 232);
+    margin: 0 0 0 20px;
+}
+
+.container .button a:hover{
+    color: rgba(0, 0, 255, 0.315);
+}
+
+.login {
+    display: flex;
+    justify-content: center;
+}
+
+.login .check {
+    height: 50px;
+    width: 300px;
+    color: white;
+    background: transparent;
+    border: 2px solid var(--cor2);
+    cursor: pointer;
+}
+
+.login .check:hover{
+    font-size: 16px;
+    transform: scale(1.05);
+}
